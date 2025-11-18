@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#ff7b00"              # Sunset Orange (sang, nổi bật)
+backgroundColor = "#2b1d0e"           # Deep warm brown (ấm, hiện đại)
+secondaryBackgroundColor = "#3b2b17"  # Lighter warm brown (rất sang)
+textColor = "#fff6e8"                 # Ivory white (dễ đọc, sang)
+font = "sans serif"
